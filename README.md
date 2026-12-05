@@ -8,6 +8,8 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=6928464016385086219"><img src="https://img.shields.io/badge/Google_Play-My_Apps-414141?style=for-the-badge&logo=google-play&logoColor=white"/></a>
   <a href="https://apps.apple.com/us/developer/abdul-manum/id1890560568"><img src="https://img.shields.io/badge/App_Store-My_Apps-0D96F6?style=for-the-badge&logo=app-store&logoColor=white"/></a>
+  <a href="https://appexsoul.com"><img src="https://img.shields.io/badge/Portfolio-appexsoul.com-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
+  <a href="mailto:contact@appexsoul.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -51,8 +53,17 @@
 | 💰 **Income Expense Budget Tracker** | [Download on the App Store](https://apps.apple.com/us/app/income-expense-budget-tracker/id6761635194) |
 
 ---
-
 ### 💼 Let's Work Together
-Have an app idea? I turn ideas into **polished, scalable, store-ready products**.
+Have an app idea or a project in mind? I turn ideas into **polished, scalable, store-ready products**.
 
-📩 **Open for freelance & long-term projects**
+📩 **Open for freelance & long-term projects. Feel free to reach out with any query!**
+
+<p align="center">
+  <a href="mailto:contact@appexsoul.com"><img src="https://img.shields.io/badge/Email-contact@appexsoul.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://appexsoul.com"><img src="https://img.shields.io/badge/Portfolio-appexsoul.com-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  📧 <b>Email:</b> <a href="mailto:contact@appexsoul.com">contact@appexsoul.com</a> &nbsp;|&nbsp;
+  🌐 <b>Website / Portfolio:</b> <a href="https://appexsoul.com">appexsoul.com</a>
+</p>
